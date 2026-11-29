@@ -64,14 +64,14 @@ Windows (Prompt de Comando):
 
 ```
 dir /s /b src\*.java > fontes.txt
-javac -d out @fontes.txt
+javac -encoding UTF-8 -d out @fontes.txt
 java -cp out controlegastos.principal.Main
 ```
 
 Linux e macOS:
 
 ```
-javac -d out $(find src -name "*.java")
+javac -encoding UTF-8 -d out $(find src -name "*.java")
 java -cp out controlegastos.principal.Main
 ```
 
@@ -81,7 +81,7 @@ O programa executa o roteiro de demonstração (inserções, atualização, remo
 OK: saldo final R$ 2499,60 confere com o esperado R$ 2499,60
 ```
 
-Se os acentos aparecerem errados no Prompt de Comando do Windows, execute `chcp 65001` antes do comando `java`.
+Se os acentos aparecerem errados no Prompt de Comando do Windows, execute chcp 65001 e rode o programa com java -Dfile.encoding=UTF-8 -cp out controlegastos.principal.Main.
 
 ### Documentação
 
