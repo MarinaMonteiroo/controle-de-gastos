@@ -1,6 +1,6 @@
 UnB - Universidade de Brasília<br>
 FCTE - Faculdade de Ciências e Tecnologias em Engenharia<br>
-OO - Orientação por Objetos<br>
+OO - Orientação à Objetos<br>
 Prof. André Luiz Peron Martins Lanna
 
 ## Trabalho Prático de Orientação por Objetos
